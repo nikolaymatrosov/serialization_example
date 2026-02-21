@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package models.v1;
+
+option go_package = "serialization_example/models/v1";
+
+message User {
+    string name = 1;
+    int32 age = 2;
+    // string email = 3; 
+}
